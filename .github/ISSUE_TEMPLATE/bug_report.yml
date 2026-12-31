@@ -1,0 +1,73 @@
+name: 问题反馈
+description: 报告可复现的问题或游戏兼容性问题
+title: "[Bug] "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        感谢反馈！请先确认使用的是最新发布包，并搜索已有 Issue。
+        请勿粘贴账号、Cookie 或访问令牌。安全漏洞请通过 Security Advisories 私下报告。
+  - type: input
+    id: mod-version
+    attributes:
+      label: 模组版本
+      description: 例如 2.0.0，可在 SotF Mods Launcher 或 manifest.json 中查看。
+    validations:
+      required: true
+  - type: input
+    id: game-version
+    attributes:
+      label: 游戏版本 / 构建
+      description: 例如 Update 2025-10-03 (build 64)，或 Steam 显示的版本。
+    validations:
+      required: true
+  - type: dropdown
+    id: role
+    attributes:
+      label: 你的联机身份
+      options:
+        - 自建房间的房主
+        - 加入他人房间的客机
+        - 单人模式
+        - 不确定
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: 复现步骤
+      description: 请说明按键、目标玩家是否安装模组、房间是否允许作弊。
+      placeholder: |
+        1. 进入多人房间，房间允许作弊
+        2. 按 F9 打开面板
+        3. 选择队友并点击……
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: 期望结果
+    validations:
+      required: true
+  - type: textarea
+    id: actual
+    attributes:
+      label: 实际结果与报错
+      placeholder: 请附上屏幕提示或 _Redloader/Latest.log 中 [TeamTeleport] 相关行。
+    validations:
+      required: true
+  - type: textarea
+    id: environment
+    attributes:
+      label: 其他环境信息
+      description: 启动器版本、是否同时使用其他模组、目标距离和地形等。
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: 提交前确认
+      options:
+        - label: 我已确认发布包解压到了游戏根目录，且没有同时保留两个 TeamTeleport.dll。
+          required: true
+        - label: 我已搜索已有 Issue，且没有在内容中包含令牌、Cookie 或其他敏感信息。
+          required: true

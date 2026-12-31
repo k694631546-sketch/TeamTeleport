@@ -1,0 +1,34 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>net6.0</TargetFramework>
+    <AssemblyName>TeamTeleport</AssemblyName>
+    <Version>2.0.0</Version>
+    <Nullable>disable</Nullable>
+    <LangVersion>10.0</LangVersion>
+    <DebugType>none</DebugType>
+    <Deterministic>true</Deterministic>
+    <EnableDefaultCompileItems>false</EnableDefaultCompileItems>
+    <GenerateDependencyFile>false</GenerateDependencyFile>
+    <NuGetAudit>false</NuGetAudit>
+    <GameRoot Condition="'$(GameRoot)' == ''">$(MSBuildProjectDirectory)\..</GameRoot>
+    <Interop>$(GameRoot)\_Redloader\Game</Interop>
+    <Loader>$(GameRoot)\_Redloader\net6</Loader>
+  </PropertyGroup>
+  <ItemGroup>
+    <Compile Include="src\*.cs" />
+    <LoaderLibrary Include="Redloader;SonsSdk;Il2CppInterop.Runtime;Il2CppInterop.Common;0Harmony" />
+    <GameLibrary Include="Endnight;Sons;Sons.Input;Sons.Gameplay.GameSetup;Sons.Multiplayer;Sons.Areas;bolt;bolt.user;Bolt.Unity;Il2Cppmscorlib;Unity.InputSystem;UnityEngine.CoreModule;UnityEngine.PhysicsModule;UnityEngine.IMGUIModule;UnityEngine.TextRenderingModule" />
+    <Reference Include="@(LoaderLibrary)">
+      <HintPath>$(Loader)\%(Identity).dll</HintPath>
+      <Private>false</Private>
+    </Reference>
+    <Reference Include="@(GameLibrary)">
+      <HintPath>$(Interop)\%(Identity).dll</HintPath>
+      <Private>false</Private>
+    </Reference>
+  </ItemGroup>
+  <Target Name="CheckGameFiles" BeforeTargets="ResolveAssemblyReferences">
+    <Error Condition="!Exists('$(Loader)\%(LoaderLibrary.Identity).dll')" Text="Missing $(Loader)\%(LoaderLibrary.Identity).dll; set GameRoot to the game folder with RedLoader." />
+    <Error Condition="!Exists('$(Interop)\%(GameLibrary.Identity).dll')" Text="Missing $(Interop)\%(GameLibrary.Identity).dll; start the game once with RedLoader first." />
+  </Target>
+</Project>

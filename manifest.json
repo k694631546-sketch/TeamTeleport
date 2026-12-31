@@ -1,0 +1,13 @@
+{
+  "id": "TeamTeleport",
+  "name": "TeamTeleport - 队友传送",
+  "author": "TeamTeleport",
+  "version": "2.0.0",
+  "description": "F9 打开队友传送面板，可在面板内改键。实时查看全员名字和距离，点「过去」传送自己，点「过来」邀请队友。支持返回原位。需房间允许传送。",
+  "loaderVersion": "0.8.6",
+  "type": "Mod",
+  "platform": "Client",
+  "dependencies": [],
+  "logColor": "#4DD6B5",
+  "url": ""
+}

@@ -1,0 +1,48 @@
+# Build output
+bin/
+obj/
+**/bin/
+**/obj/
+TestResults/
+*.user
+*.suo
+*.nupkg
+*.snupkg
+
+# Local backups, logs and scratch files
+backups/
+*.log
+*.tmp
+*.bak
+
+# Game binaries and local game/SDK files (never redistribute)
+_Redloader/
+_RedLoader/
+*.dll
+*.pdb
+*.deps.json
+*.runtimeconfig.json
+
+# Editors and operating systems
+.vs/
+.idea/
+.vscode/
+*.swp
+*~
+.DS_Store
+Thumbs.db
+
+# Python test helpers
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Local secrets (never commit tokens or .env files)
+.env
+.env.*
+*.token
+*.pem
+secrets/
+
+# Official API uploader resume state
+packaging/sotf-mods/submission-state.json

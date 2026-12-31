@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: 私下报告安全问题
+    url: https://github.com/k694631546-sketch/TeamTeleport/security/advisories/new
+    about: 请勿在公开 Issue 中披露未修复的安全漏洞。
+  - name: SotF Mods 页面
+    url: https://sotf-mods.com/
+    about: 在网站查看模组发布信息和评论。

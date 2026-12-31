@@ -1,0 +1,44 @@
+{
+  "name": "TeamTeleport - 队友传送",
+  "slug": "teamteleport",
+  "shortDescription": "F9 队友面板：查看在线队友和距离，点击「过去」把自己传送到队友身边，点击「过来」发送集合邀请并可返回原位。客户端模组，自建房间和他人房间都能用。",
+  "categorySlug": "quality-of-life",
+  "tagSlugs": [
+    "teleport",
+    "co-op",
+    "keybinds"
+  ],
+  "license": "mit",
+  "sourceUrl": "https://github.com/k694631546-sketch/TeamTeleport",
+  "supportLinks": [
+    {
+      "kind": "github",
+      "url": "https://github.com/k694631546-sketch/TeamTeleport",
+      "label": "GitHub 仓库"
+    },
+    {
+      "kind": "github",
+      "url": "https://github.com/k694631546-sketch/TeamTeleport/issues",
+      "label": "问题反馈"
+    }
+  ],
+  "videoUrl": null,
+  "nsfw": false,
+  "contentLang": "zh",
+  "platform": "Client",
+  "multiplayerRole": "client_side",
+  "dedicatedServer": "no",
+  "safeToRemove": "yes",
+  "originalAuthor": null,
+  "loaderMin": "0.8.6",
+  "testedGameBuildIds": [
+    64
+  ],
+  "dependencies": [],
+  "game": "sotf",
+  "modLoader": "redloader",
+  "version": {
+    "version": "2.0.0",
+    "channel": "release"
+  }
+}
