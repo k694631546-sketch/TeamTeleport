@@ -151,7 +151,7 @@ def upload_asset(state: dict, key: str, path: Path, purpose: str) -> dict:
         print(f"  flag [{flag.get('severity')}] {flag.get('code')}: {flag.get('path') or ''} {flag.get('detail') or ''}")
     if current.get("status") != "ready":
         raise RuntimeError(f"{key} upload is not ready: {current.get('status')} ({current.get('error') or ''})")
-    if inspection and inspection.get("status") not in (None, "ok", "warning", "clean"):
+    if inspection and inspection.get("status") not in (None, "ok", "warning", "clean", "passed"):
         raise RuntimeError(f"{key} inspection status: {inspection.get('status')}")
     return current
 

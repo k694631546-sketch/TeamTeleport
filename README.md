@@ -3,7 +3,7 @@
 [![CI](https://github.com/k694631546-sketch/TeamTeleport/actions/workflows/ci.yml/badge.svg)](https://github.com/k694631546-sketch/TeamTeleport/actions/workflows/ci.yml)
 [![GitHub release](https://img.shields.io/github/v/release/k694631546-sketch/TeamTeleport)](https://github.com/k694631546-sketch/TeamTeleport/releases/latest)
 [![License: MIT](https://img.shields.io/badge/license-MIT-green.svg)](LICENSE)
-[![SotF Mods](https://img.shields.io/badge/SotF%20Mods-TeamTeleport-2ea44f)](https://sotf-mods.com/)
+[![SotF Mods](https://img.shields.io/badge/SotF%20Mods-TeamTeleport-2ea44f)](https://sotf-mods.com/mods/hunningtuu/teamteleport)
 
 适用于 Windows 版《森林之子》的 **SotF Mods Launcher** 客户端模组，构建目标为 RedLoader 0.8.6、SonsSdk 0.8.6 和 .NET 6。按 **F9** 打开面板，查看在线队友和距离，一键传送到队友身边，发送集合邀请，或返回传送前的位置。
 
@@ -25,7 +25,7 @@
 
 ## 下载与安装
 
-从 [GitHub Releases](https://github.com/k694631546-sketch/TeamTeleport/releases/latest) 下载 **`TeamTeleport-2.0.0.zip`**，或在 SotF Mods 网站下载同一发布包。
+从 [GitHub Releases](https://github.com/k694631546-sketch/TeamTeleport/releases/latest) 下载 **`TeamTeleport-2.0.0.zip`**，或访问 [SotF Mods 页面](https://sotf-mods.com/mods/hunningtuu/teamteleport)（网站条目审核通过后可下载同一发布包）。
 
 1. 退出游戏。在 Steam 中打开《森林之子》→ 管理 → 浏览本地文件。
 2. 把 `TeamTeleport-2.0.0.zip` 解压到**含 `SonsOfTheForest.exe` 的游戏根目录**，不要解压到 `Mods` 文件夹内部。

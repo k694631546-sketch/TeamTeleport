@@ -1,3 +1,3 @@
 dc266cceb5792b2b0b689a989d10eacba8fe02faf268f1d532cedc781b5799b1  TeamTeleport-2.0.0.zip
-66db59731cf8ed0b12d7bc43ea00b7b52b55c246b0e4f58fb45a03128e19ae14  TeamTeleport-2.0.0-source.zip
+6498e1d963bbccab6e4476523f6b35f8991ec663426ea18cf51ea99435213f9c  TeamTeleport-2.0.0-source.zip
 2911be4bddf69252ad497439f525de8103ff3cf0d443b0866d2084643ce61483  TeamTeleport-2.0.0-preview.png
